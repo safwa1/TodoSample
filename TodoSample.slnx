@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="TodoSample/TodoSample.csproj">
+    <Deploy />
+  </Project>
+</Solution>

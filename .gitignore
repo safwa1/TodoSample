@@ -1,0 +1,28 @@
+## Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.userprefs
+
+## JetBrains Rider
+.idea/
+*.sln.iml
+
+## Build results
+[Bb]in/
+[Oo]bj/
+
+## .NET restore and cache
+project.lock.json
+project.fragment.lock.json
+artifacts/
+**/project.assets.json
+**/project.nuget.cache
+**/project.packagespec.json
+
+## MAUI
+*.cache
+.dtbcache.v2
+.futdcache.v2
